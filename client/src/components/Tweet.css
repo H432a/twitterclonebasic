@@ -1,0 +1,138 @@
+.tweet {
+  display: flex;
+  padding: 12px 16px;
+  border-bottom: 1px solid #2f3336;
+  transition: background-color 0.2s;
+}
+
+.tweet:hover {
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+.tweet-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin-right: 12px;
+  flex-shrink: 0;
+  text-decoration: none;
+}
+
+.tweet-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.tweet-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.tweet-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.tweet-author {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: #fff;
+}
+
+.author-name {
+  font-weight: 700;
+  font-size: 15px;
+  margin-right: 4px;
+}
+
+.author-name:hover {
+  text-decoration: underline;
+}
+
+.author-username {
+  color: #71767b;
+  font-size: 15px;
+  margin-right: 4px;
+}
+
+.tweet-time {
+  color: #71767b;
+  font-size: 15px;
+}
+
+.tweet-text {
+  font-size: 15px;
+  line-height: 20px;
+  margin-bottom: 12px;
+  word-wrap: break-word;
+  white-space: pre-wrap;
+}
+
+.tweet-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 425px;
+  margin-top: 4px;
+}
+
+.tweet-action {
+  display: flex;
+  align-items: center;
+  background: none;
+  border: none;
+  color: #71767b;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 50%;
+  transition: all 0.2s;
+  font-size: 13px;
+}
+
+.tweet-action:hover {
+  background-color: rgba(29, 155, 240, 0.1);
+}
+
+.tweet-action span {
+  margin-left: 8px;
+  min-width: 20px;
+}
+
+.reply-action:hover {
+  color: #1d9bf0;
+  background-color: rgba(29, 155, 240, 0.1);
+}
+
+.retweet-action:hover {
+  color: #00ba7c;
+  background-color: rgba(0, 186, 124, 0.1);
+}
+
+.retweet-action.active {
+  color: #00ba7c;
+}
+
+.like-action:hover {
+  color: #f91880;
+  background-color: rgba(249, 24, 128, 0.1);
+}
+
+.like-action.active {
+  color: #f91880;
+}
+
+.share-action:hover {
+  color: #1d9bf0;
+  background-color: rgba(29, 155, 240, 0.1);
+}
+
+.action-icon {
+  width: 18.75px;
+  height: 18.75px;
+  fill: currentColor;
+}
+

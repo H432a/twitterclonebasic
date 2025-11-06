@@ -1,0 +1,81 @@
+.home-container {
+  display: flex;
+  min-height: 100vh;
+  max-width: 1265px;
+  margin: 0 auto;
+}
+
+.home-main {
+  flex: 1;
+  border-left: 1px solid #2f3336;
+  border-right: 1px solid #2f3336;
+  min-height: 100vh;
+  margin-left: 0;
+  transition: margin-left 0.3s ease;
+}
+
+@media (min-width: 1024px) {
+  .home-main {
+    margin-left: 275px;
+  }
+}
+
+.home-header {
+  position: sticky;
+  top: 0;
+  background-color: rgba(0, 0, 0, 0.65);
+  backdrop-filter: blur(12px);
+  padding: 12px 16px;
+  border-bottom: 1px solid #2f3336;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+}
+
+.home-header h1 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff;
+  margin: 0;
+}
+
+.loading,
+.no-tweets {
+  padding: 40px;
+  text-align: center;
+  color: #71767b;
+  font-size: 15px;
+}
+
+.tweets-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.home-sidebar-right {
+  width: 350px;
+  padding: 12px;
+  display: none;
+}
+
+@media (min-width: 1265px) {
+  .home-sidebar-right {
+    display: block;
+  }
+}
+
+.trends-box {
+  background-color: #16181c;
+  border-radius: 16px;
+  padding: 12px;
+  margin-top: 12px;
+}
+
+.trends-box h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff;
+  padding: 12px;
+  border-bottom: 1px solid #2f3336;
+}
+
