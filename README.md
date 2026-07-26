@@ -4,12 +4,12 @@ A full-stack Twitter clone built with MongoDB, Express, React, and Node.js.
 
 ## Features
 
-- 🔐 User Authentication (Register/Login with JWT)
-- ✍️ Create and view tweets (280 character limit)
-- ❤️ Like and retweet functionality
-- 👤 User profiles with follow/unfollow
-- 🎨 Modern, Twitter-inspired dark theme UI
-- 📱 Responsive design
+- User Authentication (Register/Login with JWT)
+- Create and view tweets (280 character limit)
+- Like and retweet functionality
+- User profiles with follow/unfollow
+- Modern, Twitter-inspired dark theme UI
+- Responsive design
 
 ## Tech Stack
 
